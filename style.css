@@ -1,0 +1,238 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+scroll-behavior: smooth;
+}
+
+
+header {
+background-color: #333;
+color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 80px;
+position: fixed;
+top: 0;
+width: 100%;
+z-index: 1000;
+}
+.batman{
+height: 40px;
+}
+
+.Myname{
+color: rgb(91, 116, 255);
+text-decoration: none;
+margin: 0px 200px;
+font-weight: bold;
+font-size: 24px;
+
+
+}
+nav a {
+border-radius: 1;
+transition: all 0.3s ease;
+color: white;
+text-decoration: none;
+margin: 15px 15px;
+font-weight: bold;
+}
+
+nav a:hover {
+background-color: rgb(91, 116, 255);
+color: white;
+transform: scale(1.1);
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+section {
+height: 1000px;
+padding-top: 100px;
+text-align: center;
+border: 2px solid #333;
+}
+
+#Me{
+background-color: #ffffff;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+color: rgb(0, 0, 0);
+background-image: url('pictures/Temmie\ Wallpaper.jpg');
+background-size:200px;
+background-position:right; 
+background-repeat: no-repeat;
+position: relative;
+}
+.abtMe{
+
+margin-right: auto;
+margin-left: 0;
+padding: 20px;
+background-color: #ffffff;
+width: 800px;
+
+}
+.man{
+margin-right: 800px;
+height: 800px;
+}
+
+.text{
+font-size: 24px;
+}
+button{
+transition: all 0.3s ease;
+background-color: rgb(204, 204, 204);
+color: #333;
+border-radius: 20%;
+border: 2px;
+border-color: #333;
+width: 90px;
+height: 40px;
+}
+button:hover {
+background-color: rgb(91, 116, 255);
+color: white;
+transform: scale(1.1);
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+#creativity {
+padding: 60px 20px;
+background-color: #ffffff;
+border: 2px solid #333;
+min-height: 500px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.creativity-container {
+display: flex;
+max-width: 1200px;
+width: 100%;
+gap: 60px;
+flex-wrap: wrap;
+}
+
+.creativity-text {
+flex: 1 1 400px;
+max-width: 600px;
+}
+
+.creativity-text h2 {
+font-size: 36px;
+margin-bottom: 20px;
+font-weight: bold;
+}
+
+.creativity-text p {
+font-size: 16px;
+line-height: 1.6;
+margin-bottom: 15px;
+color: #333;
+}
+
+
+.creativity-progress {
+flex: 1 1 350px;
+max-width: 500px;
+display: flex;
+flex-direction: column;
+gap: 25px;
+}
+
+.progress-item {
+width: 100%;
+}
+
+.progress-label {
+display: flex;
+justify-content: space-between;
+font-weight: bold;
+margin-bottom: 5px;
+color: #555;
+}
+
+.progress-bar {
+width: 100%;
+height: 10px;
+background-color: #ddd;
+border-radius: 5px;
+overflow: hidden;
+}
+
+.progress-fill {
+height: 100%;
+background-color: rgb(244, 180, 20);
+border-radius: 5px 0 0 5px;
+transition: width 0.5s ease;
+}
+
+.hmm{
+height: 600px;
+width: auto;
+}
+#services{
+background-color: #ffffff;
+padding: 60px 20px;
+background-color: #ffffff;
+border: 2px solid #333;
+text-align: center;
+}
+
+.services-container {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+justify-content: center;
+max-width: 1200px;
+margin: 0 auto;
+}
+
+.service-item {
+flex: 1 1 calc(33.333% - 40px);
+color: white;
+border-radius: 12px;
+padding: 25px 20px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+min-width: 250px;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-item h3 {
+margin-top: 0;
+margin-bottom: 15px;
+font-size: 24px;
+}
+
+.service-item p {
+flex-grow: 1;
+font-size: 16px;
+margin-bottom: 25px;
+}
+
+.service-item button {
+background-color: rgba(255, 255, 255, 0.9);
+color: #333;
+border: none;
+padding: 12px 20px;
+font-weight: bold;
+border-radius: 8px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+}
+
+
+
+
+
+#contact { background-color: #ffffff; }
